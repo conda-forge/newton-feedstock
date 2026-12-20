@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: newton
-  version: "1.8.0"
+  version: "1.9.0"
   build_number: 0
 
 recipe:
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://github.com/newton-physics/newton/archive/refs/tags/v${{ version }}.zip
-  sha256: f7284071ae8d744d1856894ab239ae98e63eae3721d0fc9f50c1d663fef364f6
+  sha256: 876a142d1c4896f2eefe0e5535f42794afd50ac8e7d63b9cb2a7131d3586ac7a
 
 build:
   noarch: python
